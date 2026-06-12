@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2d1f;
+  background: #f4f8f2;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  background: linear-gradient(rgba(16, 61, 28, 0.75), rgba(16, 61, 28, 0.75)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=80')
+      center/cover no-repeat;
+  color: white;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-content {
+  max-width: 700px;
+  padding: 40px 0 80px;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  background: #7ac943;
+  color: #103d1c;
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #e9f5df;
+}
+
+.section {
+  padding: 60px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cards,
+.info-grid,
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card,
+.info-box,
+.game-box,
+.calculator,
+.metric {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card h4,
+.section h3 {
+  color: #103d1c;
+}
+
+.game-box label,
+.calculator label {
+  display: block;
+  margin: 12px 0 6px;
+}
+
+.game-box,
+.calculator {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quiz-answers {
+  display: grid;
+  gap: 10px;
+}
+
+.quiz-answers button,
+.calculator input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #c9d8c1;
+}
+
+.feedback {
+  font-weight: bold;
+}
+
+.metric {
+  text-align: center;
+}
+
+.metric strong,
+.metric span {
+  display: block;
+  font-size: 1.8rem;
+  color: #103d1c;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  background: #103d1c;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

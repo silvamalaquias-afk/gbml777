@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body onload="showTime()">
+    <header class="hero">
+      <nav class="topbar">
+        <h1>Agro Sustentável</h1>
+        <a href="#recursos">Recursos</a>
+      </nav>
+
+      <section class="hero-content">
+        <h2>Agro forte, futuro sustentável</h2>
+        <p>
+          Equilíbrio entre produção e meio ambiente com tecnologia, inovação e responsabilidade.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#quiz">Fazer quiz</a>
+          <a class="btn btn-secondary" href="#calculadora">Abrir calculadora</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="recursos" class="section">
+        <h3>Recursos digitais do projeto</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>Quiz interativo</h4>
+            <p>Teste seus conhecimentos sobre produção sustentável e meio ambiente.</p>
+          </div>
+          <div class="card">
+            <h4>Calculadora</h4>
+            <p>Estime o impacto de boas práticas no uso eficiente de água e insumos.</p>
+          </div>
+          <div class="card">
+            <h4>Infográfico</h4>
+            <p>Visualize dados e informações sobre o agro de forma simples e rápida.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section info-grid">
+        <div class="info-box">
+          <h3>Inteligência e inovação</h3>
+          <p>Uso de tecnologia para aumentar produtividade e reduzir desperdícios.</p>
+        </div>
+        <div class="info-box">
+          <h3>Produção sustentável</h3>
+          <p>Práticas responsáveis para preservar solo, água e biodiversidade.</p>
+        </div>
+      </section>
+
+      <section id="quiz" class="section game-box">
+        <h3>Quiz interativo</h3>
+        <p id="question">Carregando pergunta...</p>
+        <div id="answers" class="quiz-answers"></div>
+        <p id="feedback" class="feedback"></p>
+        <button class="btn" onclick="nextQuestion()">Próxima pergunta</button>
+      </section>
+
+      <section id="calculadora" class="section calculator">
+        <h3>Calculadora de sustentabilidade</h3>
+        <label for="area">Área cultivada (hectares):</label>
+        <input type="number" id="area" value="10" />
+        <label for="economia">Economia estimada de água por hectare (%):</label>
+        <input type="number" id="economia" value="15" />
+        <button class="btn" onclick="calculateImpact()">Calcular</button>
+        <p id="result"></p>
+      </section>
+
+      <section class="section dashboard">
+        <h3>Dashboard ambiental</h3>
+        <div class="metrics">
+          <div class="metric">
+            <span id="currentTime">--:--:--</span>
+            <small>Atualização em tempo real</small>
+          </div>
+          <div class="metric">
+            <strong>+30%</strong>
+            <small>Mais eficiência com tecnologia</small>
+          </div>
+          <div class="metric">
+            <strong>-25%</strong>
+            <small>Redução de desperdício</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Agro forte, futuro sustentável.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
